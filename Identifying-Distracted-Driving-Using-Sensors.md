@@ -1,5 +1,3 @@
-## Identifying Distracted Driving Using Sensors
-
 ###  About
 A native iPhone application that quantifies distracted driving. The application uses sensors to detect driver attention, phone motion, cabin noise, speeding events, and phone position within a vehicle.
 
